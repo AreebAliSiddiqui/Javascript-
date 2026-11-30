@@ -118,7 +118,7 @@ displayTask();
 
 // displayTasks();
 
-// // Add new 
+// // Add 
 // form.addEventListener("submit", function(event) {
 
 //     event.preventDefault();
