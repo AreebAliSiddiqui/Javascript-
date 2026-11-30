@@ -222,3 +222,36 @@ p{
         font-size: 14px;
     }
 }
+
+
+
+#ul {
+    list-style: none;
+    padding: 0;
+}
+
+#ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f1f1f1;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #222;
+}
+
+.delete-btn {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #b71c1c;
+}
