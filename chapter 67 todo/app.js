@@ -73,14 +73,10 @@ form.addEventListener('submit',function(event){
 
 let btn1 = document.getElementById("btn1");
 btn1.addEventListener('click',function(){
-   
-    // ul.removeChild(ul.lastElementChild);
+   // ul.removeChild(ul.lastElementChild);
     // todos.pop();
     localStorage.clear("todos",JSON.stringify(todos));
-//     
-// })
-displayTask();
-
+    ul.innerHTML = "";
 })
 
 

@@ -130,6 +130,12 @@ p{
     overflow-wrap: anywhere;
 }
 
+
+#ul {
+    list-style: none;
+    padding: 0;
+}
+
 /* Style list items created by JavaScript */
 
 #ul li {
@@ -142,6 +148,19 @@ p{
     line-height: 1.5;
 }
 
+
+#ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background-color: #334155;
+    color: #f1f5f9;
+    border-left: 4px solid #8b5cf6;
+    
+}
 
 /* ===== Tablet ===== */
 
@@ -234,19 +253,21 @@ p{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #f1f1f1;
     padding: 12px 15px;
     margin-bottom: 10px;
     border-radius: 8px;
-    color: #222;
+    background-color: #334155;
+    color: #f1f5f9;
+    border-left: 4px solid #8b5cf6;
+    
 }
 
-.delete-btn {
+/* .delete-btn {
     background-color: #e53935;
     color: white;
     border: none;
-    padding: 8px 12px;
-    border-radius: 6px;
+    padding: 6px 10px;
+    border-radius: 10px;
     cursor: pointer;
     font-size: 16px;
     transition: 0.3s;
@@ -254,4 +275,19 @@ p{
 
 .delete-btn:hover {
     background-color: #b71c1c;
+} */
+
+.delete-btn {
+    background-color: #7f1d1d;
+    color: #fecaca;
+    border: 1px solid #ef4444;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+    color: #ffffff;
 }
